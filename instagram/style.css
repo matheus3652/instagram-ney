@@ -1,0 +1,176 @@
+body{
+   
+    font-family: -apple-system, BlinkMacSystemFont, 
+               "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+header{
+    display:flex;
+    width: 150%;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.103);
+}
+
+#insta{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    margin-left: 190px;
+    width: 100px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.103);
+
+
+}
+.card{
+    display: flex;
+    margin-left: 700px;
+    margin-top:8px;
+}
+
+.card .sing{
+    display: flex;
+    margin-top: 9px;
+    margin-left: 25px;
+        text-decoration: none;
+        font-weight: 550;
+    color: rgb(29, 12, 255);
+}
+.card .login{
+    background-color: rgb(48, 12, 253);
+    font-weight: 550;
+    padding: 12px 18px;
+    height: 14px;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+}
+
+.neymar{
+    display: flex ;
+    width: 100%;
+    height: 100%;
+    margin-top: 300px;
+    margin-left: 400px;
+    margin-top: 40px;
+    
+}
+.neymar img{
+    object-fit: cover;
+    border-radius: 50%;
+}
+.segui{
+    margin-left: 580px;
+    margin-top: -161px;
+}
+
+.ney{
+    margin-left: 580px;
+    margin-top: -12px;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.61);
+    
+}
+.numeros{
+    display: flex;
+    margin-left: 583px;
+    gap: 80px;
+    font-weight: 600;
+}
+.info{
+    display: flex;
+    margin-left: 630px;
+    margin-top: -22px;
+    gap: 80px 77px;
+    color: rgba(0, 0, 0, 0.253);
+}
+
+.feitos{
+    display: flex;
+    gap: 40px;
+    margin-left: 264px;
+    margin-top: 90px;
+}
+
+ #blaze{
+object-fit: cover;
+width: 80px;
+height: 80px;
+border-radius: 200px;
+ border: 3px solid rgb(179, 175, 175);
+ padding: 3px;
+
+}
+
+ #leilao{
+object-fit: cover;
+width: 80px;
+height: 80px;
+border-radius: 200px;
+border: 3px solid rgb(179, 175, 175);
+ padding: 3px;
+}
+ #inj{
+object-fit: cover;
+width: 80px;
+height: 80px;
+border-radius: 200px;
+border: 3px solid rgb(179, 175, 175);
+ padding: 3px;
+}
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin-top: 85px;
+}
+
+.tabs svg {
+  cursor: pointer;
+  color: rgba(0,0,0,0.4);
+}
+
+.tabs svg.ativo {
+  color: black;
+  border-bottom: 2px solid black;
+  padding-bottom: 12px;
+}
+.grid-post {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 20px;
+  margin-left: 230px;
+  gap: 4px; 
+  max-width: 750px;
+}
+
+.post {
+  position: relative;
+  aspect-ratio: 1 / 1; 
+  cursor: pointer;
+}
+
+.post img {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+}
+.post .overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background-color: rgba(0, 0, 0, 0.411);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.post:hover .overlay {
+  opacity: 1;
+}
